@@ -214,5 +214,32 @@
   "as_of": "2026-12-03 21:08:40 UTC",
   "final": true,
   "chain_fallback": false
+ },
+ "2026-12-04": {
+  "values": {
+   "vixeqVix": 2.11,
+   "dspx": 39.0,
+   "nvda": 150.6,
+   "vix": 20.5,
+   "vvix": 88.2,
+   "vixVxv": 1.01,
+   "vix9dVix": 0.88,
+   "skew": 155.1,
+   "pcEquity": 0.47,
+   "pcTotal": 0.8,
+   "pcIndex": 0.93,
+   "spxGex": -15.0,
+   "dealerGamma": 1.1,
+   "netDelta": 0.0
+  },
+  "raw": {
+   "gex90_b": -15.03,
+   "gex9_b": 2.71,
+   "delta_shares_m": 13.4,
+   "n_expirations": 29
+  },
+  "as_of": "2026-12-04 10:47:21 UTC",
+  "final": false,
+  "chain_fallback": true
  }
 }
